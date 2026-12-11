@@ -29,8 +29,31 @@ Please note that **not all labs support all combinations of EEG with other measu
 
 The Experimental Psychology department uses **TMSi EEG systems**, available in the following labs:
 
-- **H-184** (Heymans Building, basement)
-- **H-186** (Heymans Building)
+- **H-184** (Heymans Building, basement) – see important note about switching set-ups
+- **H-186** (Heymans Building, basement)
+
+## Switching set-ups in H-184
+
+H-184 houses two distinct set-ups, which differ in the computer that is used to run the experiment software. (Both set-ups use the same EyeLink and acquisition computers.) 
+
+- Default system: A PC running Windows, located in the experimenter area (outside of the cubicle).
+- RIFT system: A PC running Ubuntu, located in the participant cubicle. The main advantage of this system is that it can use a very high refresh rate, as needed for RIFT studies.
+
+__Important:__ After using the RIFT system, switch the set-up back to the default system.
+
+To switch from the default system to the RIFT system, do the following:
+
+- EyeLink PC: disconnect the blue ethernet cable that goes to the default system, and connect the blue ethernet cable that goes to the RIFT system (through the hole in the wall)
+- Participant monitor: switch input to Display Port
+- Participant keyboard and mouse: disconnect from RIFT system and connect to USB inputs on the participant monitor
+- TMSi amplifier: disconnect event-exchanger cable (the big flat cable at the back of the amplifier) that goes to the default system, and reconnect the event-exchanger that goes to the RIFT system
+
+To switch from the RIFT system to the default system, do the following:
+
+- EyeLink PC: disconnect the blue ethernet cable that goes to the RIFT system (through the hole in the wall), and connect the blue ethernet cable that goes to the default system 
+- Participant monitor: switch input to HMDI-2
+- Participant keyboard and mouse: disconnect from USB inputs on the participant monitor and reconnect to RIFT system
+- TMSi amplifier: disconnect event-exchanger cable (the big flat cable at the back of the amplifier) that goes to the RIFT system, and reconnect the event-exchanger that goes to the default system
 
 ## Typical workflow for an EEG study
 
